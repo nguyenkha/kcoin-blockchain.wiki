@@ -44,7 +44,7 @@ Các giao dịch được định danh bằng giá trị băm tương ứng vớ
 
 * **Quản lý ví**: Phát sinh thêm địa chỉ nhận tiền (bao gồm private key, public key và địa chỉ), thêm/xóa các địa chỉ đang có (chú ý việc xóa sẽ làm giảm số tiền người dùng sở hữu trên ví) trên giao diện và upload/download tập tin. Nâng cao: Hỗ trợ passphrase cho private key.
 
-* **Đồng bộ thông tin với blockchain**: Sử dụng REST API và WebSocket API của blockchain để nhận thông tin về các khối đã có, các giao dịch đang chờ, các khối giao dịch mới phát sinh... từ đó xác định chính xác số tiền người dùng đang có trong ví.
+* **Đồng bộ thông tin với blockchain**: Sử dụng REST API và WebSocket API của blockchain để nhận thông tin về các khối đã có, các giao dịch đang chờ, các khối giao dịch mới phát sinh... từ đó xác định chính xác số tiền người dùng đang có trong ví. Thông tin này được đồng bộ thông qua blockchain do đó gửi/nhận tiền giữa toàn bộ sinh viên trong lớp (thực tế là bất kỳ ai).
 
 * **Tạo giao dịch chuyển tiền**: Người dùng sử dụng các khoản đang có trong các địa chỉ để chuyển tiền cho một địa chỉ khác. Nâng cao: Hỗ trợ 2FA khi gửi tiền đi.
 
