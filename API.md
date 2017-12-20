@@ -1,6 +1,6 @@
 # URL
 
-KCoin blockchain API (bao gồm REST và WebSocket) hoạt động tại địa chỉ [https://api.kcoin.club](https://api.kcoin.club) với mã nguồn được công khai trong git repository này do đó có thể tham khảo trực tiếp mã nguồn để nắm rõ hơn cách hoạt động API được viết bằng Node.js, Restify và Knex.js với cơ sở dữ liệu PostgreSQL.
+KCoin blockchain API (bao gồm REST và WebSocket) hoạt động tại địa chỉ [https://api.kcoin.club](https://api.kcoin.club) với mã nguồn được công khai trong git repository này do đó có thể tham khảo trực tiếp mã nguồn để nắm rõ hơn cách hoạt động API được viết bằng Node.js, Restify và Knex.js với cơ sở dữ liệu PostgreSQL. API được cài đặt *công khai* và *KHÔNG* sử dụng bất kỳ phương thức xác thực web nào ngoài giao thức kiểm tra sự thỏa mãn dữ liệu cụ thể là transaction được gửi vào blockchain.
 
 # REST
 
