@@ -14,7 +14,7 @@ Thông tin sở hữu tiền được lưu trong các khối thông tin (block) 
 
 ### Block
 
-Một khối bao gồm các giao dịch đã được xác nhận bằng công làm việc (proof-of-work - POW) thông qua việc tìm một chuỗi băm (hash) của khối thỏa mãn một điều kiện cho trước là nhỏ hơn một con số nào đó được cộng đồng thống nhất. Người tìm ra khối gọi gọi là thợ mỏ (miner) sử dụng năng lực tính toán của máy tính để tìm ra chuỗi băm được thưởng một khoản KCoin cho công làm việc. Khối thỏa mãn điều kiện sẽ được blockchain chấp nhận và đưa vào trong dữ liệu nối tiếp với khối trước đó thông qua việc tham chiếu đến chuỗi băm của khối đó, từ đó nối dài khối dữ liệu thành một chuỗi. Khối khởi đầu được tạo ra bởi tác giả của hệ thống gọi là Genesis block. Thời gian trung bình để tạo một khối mới khoảng 5-7 phút.
+Một khối bao gồm các giao dịch đã được xác nhận bằng công làm việc (proof-of-work - POW) thông qua việc tìm một chuỗi băm (hash) của khối thỏa mãn một điều kiện cho trước là nhỏ hơn một con số nào đó được cộng đồng thống nhất. Người tìm ra khối gọi gọi là thợ mỏ (miner) sử dụng năng lực tính toán của máy tính để tìm ra chuỗi băm được thưởng một khoản KCoin cho công làm việc. Khối thỏa mãn điều kiện sẽ được blockchain chấp nhận và đưa vào trong dữ liệu nối tiếp với khối trước đó thông qua việc tham chiếu đến chuỗi băm của khối đó, từ đó nối dài khối dữ liệu thành một chuỗi. Khối khởi đầu được tạo ra bởi tác giả của hệ thống gọi là Genesis block. Thời gian trung bình để tạo một khối mới khoảng 5-7 phút với tối đa 50 giao dịch trong một khối (bao gồm cả giao dịch thưởng tiền đào).
 
 ```
 Genesis block (prev block: 0, hash: 123) <- Block 1 (prev block: 123, hash: 456) <- Block 2 (prev block 456, hash: 789)
