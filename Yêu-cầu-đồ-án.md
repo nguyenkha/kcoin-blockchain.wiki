@@ -1,4 +1,4 @@
-> KCoin được tạo ra với **mục đích học tập, nghiên cứu** phục vụ đồ án cuối kỳ môn học *CTT522 - Các công nghệ mới trong phát triển phần mềm*, không phục vụ thương mại hay triển khai thực tế. Tham khảo giao thức hoạt động của Bitcoin và đơn giản hóa (chỉ hỗ trợ một nhánh duy nhất, bỏ qua sự nhất quán do chỉ sử dụng một miner) nhằm dễ tiếp cận.
+> Thông báo từ chối trách nhiệm: KCoin được tạo ra với **mục đích học tập, nghiên cứu** phục vụ đồ án cuối kỳ môn học *CTT522 - Các công nghệ mới trong phát triển phần mềm*, không phục vụ thương mại hay triển khai thực tế. Tham khảo giao thức hoạt động của Bitcoin và đơn giản hóa (chỉ hỗ trợ một nhánh duy nhất, bỏ qua sự nhất quán do chỉ sử dụng một miner) nhằm dễ tiếp cận.
 
 # Ví tiền điện tử KCoin
 
