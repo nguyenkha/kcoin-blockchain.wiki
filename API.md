@@ -8,7 +8,15 @@ Sử dụng JSON để gửi (với POST request) và JSON để trả kết qu�
 
 ## GET /blocks
 
-Danh sách các block và transaction tương ứng trong từng block đã được lưu trữ thỏa mãn proof-of-work đươc sắp xếp từ block cũ nhất (Genesis block) tới block mới nhất.
+Danh sách các block và transaction tương ứng trong từng block đã được lưu trữ thỏa mãn proof-of-work đươc sắp xếp từ block cũ nhất (Genesis block) tới block mới nhất. 
+
+Tham số phân trang:
+
+* `limit` số lượng block trả về (tối đa 100 blocks/request)
+
+* `offset` vị trí bắt đầu (từ 0)
+
+Số lượng tất cả các block đang có trả về thông qua header `x-total-count`
 
 ```
 [
