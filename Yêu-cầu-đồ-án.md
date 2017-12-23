@@ -24,7 +24,7 @@ Genesis block (prev block: 0, hash: 123) <- Block 1 (prev block: 123, hash: 456)
 
 Các giao dịch được người sử dụng (bất kỳ ai) gửi lên blockchain nhằm thông báo việc thực hiện giao dịch bao gồm các khoản tiền đầu vào (inputs) và các khoản tiền đầu ra (output). Người gửi tiền phải chứng minh sự sở hữu của họ với các khoản tiền đầu vào bằng cách sử dụng khóa bí mật để ký trên giao dịch và blockchain hay miner hay bất kỳ ai có thể kiểm tra được sự sở hữu đó thông qua khóa công khai (public key) và địa chỉ. Việc thực hiện giao dịch sẽ tạo ra (các) khoản tiền đầu ra để sử dụng sau này. Một khoản đầu ra chỉ có thể được sử dụng **TOÀN BỘ MỘT LẦN**, do đó để chuyển một khoản tiền nhỏ hơn số tiền một khoản đầu vào thì cần thêm một địa chỉ nữa để nhận tiền thối, địa chỉ này thuộc sở hữu của người gửi tiền.
 
-Ngoài các giao dịch không hợp lệ (không đúng định dạng, không thỏa mãn điều kiện sở hữu) các giao dịch lưu trên blockchaiun được chia thành 2 nhóm: giao dịch đang chờ xác nhận (unconfirmed transaction) được đặt vào khu chờ (pool) và giao dịch đã được xác nhận (confirmed transaction) được đặt trong 
+Ngoài các giao dịch không hợp lệ (không đúng định dạng, không thỏa mãn điều kiện sở hữu) không được chấp nahan65 các giao dịch lưu trên blockchain được chia thành 2 nhóm: giao dịch đang chờ xác nhận (unconfirmed transaction) được đặt vào khu chờ (pool) và giao dịch đã được xác nhận (confirmed transaction) được đặt trong 
 
 ### Băm
 
