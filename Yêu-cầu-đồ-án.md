@@ -48,5 +48,7 @@ Các giao dịch được định danh bằng giá trị băm tương ứng vớ
 
 * **Rút tiền ra khỏi tài khoản**: Người dùng sử dụng các khoản đang có trong các địa chỉ để chuyển tiền cho một địa chỉ khác. Nâng cao: Hỗ trợ 2FA khi gửi tiền đi.
 
+* **Xem danh sách các giao dịch trên tài khoản**: Nạp tiền & rút tiền hoặc các loại giao dịch khác (nếu có)
+
 * **Đồng bộ thông tin với blockchain**: Sử dụng REST API và WebSocket API của blockchain để nhận thông tin về các khối đã có, các giao dịch đang chờ, các khối giao dịch mới phát sinh... từ đó xác định chính xác số tiền người dùng đang có trong ví. Thông tin này được đồng bộ thông qua blockchain do đó gửi/nhận tiền giữa toàn bộ sinh viên trong lớp (thực tế là bất kỳ ai).
 
