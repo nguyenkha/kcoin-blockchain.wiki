@@ -42,11 +42,11 @@ Các giao dịch được định danh bằng giá trị băm tương ứng vớ
 
 * **Quản lý người dùng**: Đăng ký, đăng nhập, đăng xuất, quên mật khẩu (có xác thực email). Nâng cao: 2FA bằng SMS hoặc Google Authenticator.
 
-* **Quản lý ví**: Phát sinh thêm địa chỉ nhận tiền (bao gồm private key, public key và địa chỉ), thêm/xóa các địa chỉ đang có (chú ý việc xóa sẽ làm giảm số tiền người dùng sở hữu trên ví) trên giao diện và upload/download tập tin. Nâng cao: Hỗ trợ passphrase cho private key.
+* **Quản lý ví**: Mỗi tài khoản được cấp một địa chỉ để nhận tiền, người dùng thấy được địa chỉ nhưng KHÔNG được thấy public key và private key của địa chỉ, danh sách này do hệ thống của bạn tự quản lý và phải được bảo mật hợp lý => mất thông tin => sập sàn/ví.
+
+* **Nạp tiền vào tài khoản**: Người sử dụng dùng địa chỉ được phát sinh để nhận tiền từ các nguồn khác thông qua blockchain. Khi giao dịch nhận được tiền được xác nhận trên blockchain (có trong block), tiền được cộng vào số dư tài khoản của người sử dụng.
+
+* **Rút tiền ra khỏi tài khoản**: Người dùng sử dụng các khoản đang có trong các địa chỉ để chuyển tiền cho một địa chỉ khác. Nâng cao: Hỗ trợ 2FA khi gửi tiền đi.
 
 * **Đồng bộ thông tin với blockchain**: Sử dụng REST API và WebSocket API của blockchain để nhận thông tin về các khối đã có, các giao dịch đang chờ, các khối giao dịch mới phát sinh... từ đó xác định chính xác số tiền người dùng đang có trong ví. Thông tin này được đồng bộ thông qua blockchain do đó gửi/nhận tiền giữa toàn bộ sinh viên trong lớp (thực tế là bất kỳ ai).
-
-* **Tạo giao dịch chuyển tiền**: Người dùng sử dụng các khoản đang có trong các địa chỉ để chuyển tiền cho một địa chỉ khác. Nâng cao: Hỗ trợ 2FA khi gửi tiền đi.
-
-* **Xem các thông tin về blockchain**: Thể hiện trên giao diện thông tin về các khối, giao dịch đang có trên blockchain.
 
