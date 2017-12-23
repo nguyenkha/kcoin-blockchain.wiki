@@ -12,6 +12,6 @@ Blockchain không lưu trữ số dư của một địa chỉ mà chỉ ghi nh�
 
 ## Giải pháp kỹ thuật
 
-Theo dõi các block mới được phát sinh để cộng/trừ số dư trên các địa chỉ hoặc tính lại (nên tìm cách tính hiệu quả) => cộng trừ hoặc tính lại số dư tài khoản của một người dùng hoặc chỉ cộng lại trên UI tổng tiền trên các địa chỉ.
+Theo dõi các block mới được phát sinh (qua WebSocket API) để cộng/trừ số dư trên các địa chỉ hoặc tính lại (nên tìm cách tính hiệu quả) => cộng trừ hoặc tính lại số dư tài khoản của một người dùng hoặc chỉ cộng lại trên UI tổng tiền trên các địa chỉ.
 
 Thông tin trên block là không thể thay đổi về mặt hoạt động nghĩa là một khi giao dịch đã được xác nhận sẽ không có thao tác hoàn tác hay xóa đi do đó có thể thực hiện việc cộng/trừ từ số dư trước đó, tuy nhiên vẫn nên theo dõi để tránh trường hợp không nhận được thông tin block mới hoặc mạng có vấn đề dẫn đến hụt thông tin về các block => số dư không chính xác => các thao tác chuyển tiền sau này có thể gặp lỗi.
