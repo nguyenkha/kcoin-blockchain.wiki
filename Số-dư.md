@@ -20,7 +20,7 @@ Mỗi người dùng có số dư tài khoản ban đầu bằng 0. Ghi nhận l
 
 * Rút tiền ra khỏi tài khoản (chuyển đến địa chỉ do người dùng chỉ định):
 
-  - Địa chỉ rút nằm trong hệ thống => có thể cập nhật các số dư mà không cần chuyển thông tin giao dịch tới blockchain. Tuy nhiên vẫn có thể xử lý giống như ngoài hệ thống nhưng chuyển nội bộ sẽ nhanh hơn (không cần chờ blockchain confirm)
+  - Địa chỉ rút nằm trong hệ thống => có thể cập nhật các số dư mà không cần chuyển thông tin giao dịch tới blockchain. Tuy nhiên vẫn có thể xử lý giống như ngoài hệ thống nhưng chuyển nội bộ sẽ nhanh hơn (không cần chờ blockchain xác nhận)
 
   - Địa chỉ rút nằm ngoài hệ thống (nằm trên hệ thống của nhóm khác) => đẩy thông tin giao dịch lên blockchain
 
