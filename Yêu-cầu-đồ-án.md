@@ -42,7 +42,7 @@ Các giao dịch được định danh bằng giá trị băm tương ứng vớ
 
 * **Quản lý người dùng**: Đăng ký, đăng nhập, đăng xuất, quên mật khẩu (có xác thực email). Nâng cao: 2FA bằng SMS hoặc Google Authenticator.
 
-* **Quản lý ví**: Mỗi tài khoản được cấp một địa chỉ để nhận tiền, người dùng thấy được địa chỉ nhưng KHÔNG được thấy public key và private key của địa chỉ, danh sách này do hệ thống của bạn tự quản lý và phải được bảo mật hợp lý => mất thông tin => sập sàn/ví.
+* **Quản lý tài khoản**: Người dùng thấy được số dư thực tế và số dư khả dụng. Mỗi tài khoản được cấp một địa chỉ để nhận tiền, người dùng thấy được địa chỉ nhưng KHÔNG được thấy public key và private key của địa chỉ, danh sách này do hệ thống của bạn tự quản lý và phải được bảo mật hợp lý => mất thông tin => sập sàn/ví.
 
 * **Nạp tiền vào tài khoản**: Người sử dụng dùng địa chỉ được phát sinh để nhận tiền từ các nguồn khác thông qua blockchain. Khi giao dịch nhận được tiền được xác nhận trên blockchain (có trong block), tiền được cộng vào số dư tài khoản của người sử dụng.
 
