@@ -1,6 +1,4 @@
-# Số dư
-
-## Số dư địa chỉ
+# Số dư địa chỉ
 
 Blockchain không lưu trữ số dư của một địa chỉ mà chỉ ghi nhận các giao dịch chuyển tiền đến địa chỉ thông qua transaction output dạng `ADD [địa chỉ]`. Do đó:
 
@@ -8,11 +6,11 @@ Blockchain không lưu trữ số dư của một địa chỉ mà chỉ ghi nh�
 
 - Xuất hiện một giao dịch chuyển tiền đi từ một địa chỉ được xác nhận (trong block) sử dụng một output trước đó đã cộng số dư cho địa chỉ => trừ vào số dư địa chỉ.
 
-## Số dư hệ thống
+# Số dư hệ thống
 
 Hệ thống quản lý một số lượng địa chỉ ít nhất bằng số lượng người sử dụng và các địa chỉ khác nếu cần. Số dư này ít nhất phải bằng tổng số dư tất cả các tài khoản của người dùng.
 
-## Số dư tài khoản
+# Số dư tài khoản
 
 Mỗi người dùng có số dư tài khoản ban đầu bằng 0. Ghi nhận lại các giao dịch trên ví:
 
@@ -26,6 +24,6 @@ Mỗi người dùng có số dư tài khoản ban đầu bằng 0. Ghi nhận l
 
 Khi đang có giao dịch rút tiền đã được tạo thì số dư tài khoản bị tạm trừ (số dư khả dụng) để tránh việc chuyển tiền hai lần quá số dư tài khoản.
 
-## Giải pháp kỹ thuật
+# Giải pháp kỹ thuật
 
 Theo dõi các block mới được phát sinh (qua WebSocket API) để cộng/trừ số dư trên các địa chỉ hoặc tính lại (nên tìm cách tính hiệu quả) => tính lại số dư các địa chỉ và hệ thống
