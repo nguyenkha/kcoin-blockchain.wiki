@@ -24,6 +24,8 @@ Mỗi người dùng có số dư tài khoản ban đầu bằng 0. Ghi nhận l
 
   - Địa chỉ rút nằm ngoài hệ thống (nằm trên hệ thống của nhóm khác) => đẩy thông tin giao dịch lên blockchain
 
+Khi đang có giao dịch rút tiền đã được tạo thì số dư tài khoản bị tạm trừ (số dư khả dụng) để tránh việc chuyển tiền hai lần quá số dư tài khoản.
+
 ## Giải pháp kỹ thuật
 
 Theo dõi các block mới được phát sinh (qua WebSocket API) để cộng/trừ số dư trên các địa chỉ hoặc tính lại (nên tìm cách tính hiệu quả) => tính lại số dư các địa chỉ và hệ thống
