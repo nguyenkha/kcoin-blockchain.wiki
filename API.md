@@ -12,97 +12,99 @@ Danh sách các block và transaction tương ứng trong từng block đã đư
 
 Tham số phân trang:
 
-* `limit` số lượng block trả về (tối đa 100 blocks/request)
+* `limit` số lượng block trả về (tối đa 100 blocks/request). Mặc định `100`.
 
-* `offset` vị trí bắt đầu (từ 0)
+* `offset` vị trí bắt đầu (từ 0). Mặc định `0`.
+
+* `order` sắp xếp tăng hay giảm (0 - cũ => mới), (-1 - mới => cũ). Mặc định `0`
 
 Số lượng tất cả các block đang có trả về thông qua header `x-total-count`
 
 ```
 [
   {
-    "hash":"000cb3285f2234526945936f330a45d9e3520735339011feb74a26f48a1f0426",
-    "nonce":20273,
+    "hash":"00078d1d27cae93b09f1a2769d6ab4008c8db812141ac574970d28604f9ff484",
+    "nonce":2553,
     "version":1,
-    "timestamp":1513729801,
+    "timestamp":1513958085,
     "difficulty":3,
     "transactions":[
       {
-        "hash":"899d3f6d56fb16f3f7fd3e2608fa1fce1099f93398b93afcc0cd227effff983b",
+        "hash":"ce91809664e549f740c38fc6d5364511269a81e589fdcd640eefa652054bf76c",
         "inputs":[
           {
-            "unlockScript":"KCOIN BLOCKCHAIN BY KHA DO @ JAPAN DEC 2017",
-            "referencedOutputHash":"00000000000000000000000000000000",
+            "unlockScript":"KCOIN BLOCKCHAIN BY KHA DO @ QUOINE JP DEC 2017",
+            "referencedOutputHash":"0000000000000000000000000000000000000000000000000000000000000000",
             "referencedOutputIndex":-1
           }
         ],
         "outputs":[
           {
             "value":281190,
-            "lockScript":"ADD e813260dc0015f9bc91abd9fc3e3bd1e3120d9540d70df3b512a3ce89cefb4f3"
+            "lockScript":"ADD aa5f720c8080d81b9bd9781bf85c38c4d24cc010d0536e667f169ac8a5eb72d0"
           }
         ],
         "version":1
       }
     ],
-    "transactionsHash":"899d3f6d56fb16f3f7fd3e2608fa1fce1099f93398b93afcc0cd227effff983b",
+    "transactionsHash":"ce91809664e549f740c38fc6d5364511269a81e589fdcd640eefa652054bf76c",
     "previousBlockHash":"0000000000000000000000000000000000000000000000000000000000000000"
   },
   {
-    "hash":"000ffc05a98493f3c6d75db24b68e532bfd3495138b01a1c477990d93a23c2e7",
-    "nonce":70,
+    "hash":"000023a2169f138d095294b7c23df837a1f1059b1ae338b5287316f16d64307f",
+    "nonce":1556,
     "version":1,
-    "timestamp":1513730300,
+    "timestamp":1513958560,
     "difficulty":3,
     "transactions":[
       {
-        "hash":"77287f9551f82026632facef34aefd61d674bf3b0259a68458c7ed71836cd57f",
+        "hash":"2a68277346418c850a2fcbcfc059d486222689fab237f1b20fe20c8b41a84d9b",
         "inputs":[
           {
-            "unlockScript":"DATETIME Wed Dec 20 2017 00:38:20 GMT+0000 (UTC)",
-            "referencedOutputHash":"00000000000000000000000000000000",
+            "unlockScript":"DATETIME Fri Dec 22 2017 16:02:40 GMT+0000 (UTC)",
+            "referencedOutputHash":"0000000000000000000000000000000000000000000000000000000000000000",
             "referencedOutputIndex":-1
           }
         ],
         "outputs":[
           {
             "value":281190,
-            "lockScript":"ADD e813260dc0015f9bc91abd9fc3e3bd1e3120d9540d70df3b512a3ce89cefb4f3"
+            "lockScript":"ADD aa5f720c8080d81b9bd9781bf85c38c4d24cc010d0536e667f169ac8a5eb72d0"
           }
         ],
         "version":1
       }
     ],
-    "transactionsHash":"77287f9551f82026632facef34aefd61d674bf3b0259a68458c7ed71836cd57f",
-    "previousBlockHash":"000cb3285f2234526945936f330a45d9e3520735339011feb74a26f48a1f0426"
+    "transactionsHash":"2a68277346418c850a2fcbcfc059d486222689fab237f1b20fe20c8b41a84d9b",
+    "previousBlockHash":"00078d1d27cae93b09f1a2769d6ab4008c8db812141ac574970d28604f9ff484"
   },
   {
-    "hash":"000efc3c52a89da3c25dbcde5c8efe6e8cc92654e94416b999b7982f2e5e5be9",
-    "nonce":1844,
+    "hash":"0008f27b6f986dfa58760e4e5d1190031074059c5fc427e0edd202080725f022",
+    "nonce":4595,
     "version":1,
-    "timestamp":1513730602,
+    "timestamp":1513959176,
     "difficulty":3,
     "transactions":[
       {
-        "hash":"a5f8aa9c10ff0ff5efedc714a5a92eca4f15064a2d612b5a5f8205f360bf9d97",
+        "hash":"4225e689306c6f2f7681b71e33d9c3f27ef30d51ab87949fb91220783f97d4d4",
         "inputs":[
           {
-            "unlockScript":"DATETIME Wed Dec 20 2017 00:43:22 GMT+0000 (UTC)",
-            "referencedOutputHash":"00000000000000000000000000000000",
+            "unlockScript":"DATETIME Fri Dec 22 2017 16:12:56 GMT+0000 (UTC)",
+            "referencedOutputHash":"0000000000000000000000000000000000000000000000000000000000000000",
             "referencedOutputIndex":-1
           }
         ],
         "outputs":[
           {
             "value":281190,
-            "lockScript":"ADD e813260dc0015f9bc91abd9fc3e3bd1e3120d9540d70df3b512a3ce89cefb4f3"
+            "lockScript":"ADD aa5f720c8080d81b9bd9781bf85c38c4d24cc010d0536e667f169ac8a5eb72d0"
           }
         ],
         "version":1
       }
     ],
-    "transactionsHash":"a5f8aa9c10ff0ff5efedc714a5a92eca4f15064a2d612b5a5f8205f360bf9d97",
-    "previousBlockHash":"000ffc05a98493f3c6d75db24b68e532bfd3495138b01a1c477990d93a23c2e7"
+    "transactionsHash":"4225e689306c6f2f7681b71e33d9c3f27ef30d51ab87949fb91220783f97d4d4",
+    "previousBlockHash":"000023a2169f138d095294b7c23df837a1f1059b1ae338b5287316f16d64307f"
   }
 ]
 ```
