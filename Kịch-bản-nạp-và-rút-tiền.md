@@ -12,7 +12,7 @@
 
 2. Gửi email đề nghị xác nhận việc chuyển tiền (tương tự quên mật khẩu) và/hoặc 2FA
 
-3. Sau khi nhận được xác nhận email và/hoặc 2FA, hệ thống tạo giao dịch **Rút tiền** với trạng thái `khởi tạo` và tạm trừ số dư tài khoản của người dùng (số dư khả dụng)
+3. Sau khi nhận được xác nhận email và/hoặc 2FA, chuyển giao dịch sang `đang xử lý` và tạm trừ số dư tài khoản của người dùng (số dư khả dụng)
 
 4. Hệ thống tạo giao dịch chuyển tiền với nguồn tiền từ các địa chỉ đang có => đẩy thông tin giao dịch lên blockchain. Cập nhật trạng thái giao dịch **Rút tiền** sang `đang xử lý` => gửi email thông báo (không bắt buộc)
 
