@@ -14,7 +14,7 @@ Thông tin sở hữu tiền được lưu trong các khối thông tin (block) 
 
 ### Block
 
-Một khối bao gồm các giao dịch đã được xác nhận bằng công làm việc (proof-of-work - POW) thông qua việc tìm một chuỗi băm (hash) của khối thỏa mãn một điều kiện cho trước là nhỏ hơn một con số nào đó được cộng đồng thống nhất. Người tìm ra khối gọi gọi là thợ mỏ (miner) sử dụng năng lực tính toán của máy tính để tìm ra chuỗi băm được thưởng một khoản KCoin cho công làm việc. Khối thỏa mãn điều kiện sẽ được blockchain chấp nhận và đưa vào trong dữ liệu nối tiếp với khối trước đó thông qua việc tham chiếu đến chuỗi băm của khối đó, từ đó nối dài khối dữ liệu thành một chuỗi. Khối khởi đầu được tạo ra bởi tác giả của hệ thống gọi là Genesis block. Thời gian trung bình để tạo một khối mới khoảng 5-7 phút với tối đa 50 giao dịch trong một khối (bao gồm cả giao dịch thưởng tiền đào).
+Một khối bao gồm các giao dịch đã được xác nhận bằng công làm việc (proof-of-work - POW) thông qua việc tìm một chuỗi băm (hash) của khối thỏa mãn một điều kiện cho trước là nhỏ hơn một con số nào đó được cộng đồng thống nhất. Người tìm ra khối gọi gọi là thợ mỏ (miner) sử dụng năng lực tính toán của máy tính để tìm ra chuỗi băm được thưởng một khoản KCoin cho công làm việc. Khối thỏa mãn điều kiện sẽ được blockchain chấp nhận và đưa vào trong dữ liệu nối tiếp với khối trước đó thông qua việc tham chiếu đến chuỗi băm của khối đó, từ đó nối dài khối dữ liệu thành một chuỗi. Khối khởi đầu được tạo ra bởi tác giả của hệ thống gọi là Genesis block. Thời gian trung bình để tạo một khối mới khoảng 10-12 phút với tối đa 50 giao dịch trong một khối (bao gồm cả giao dịch thưởng tiền đào).
 
 ```
 Genesis block (prev block: 0, hash: 123) <- Block 1 (prev block: 123, hash: 456) <- Block 2 (prev block 456, hash: 789)
@@ -24,7 +24,7 @@ Genesis block (prev block: 0, hash: 123) <- Block 1 (prev block: 123, hash: 456)
 
 Các giao dịch được người sử dụng (bất kỳ ai) gửi lên blockchain nhằm thông báo việc thực hiện giao dịch bao gồm các khoản tiền đầu vào (inputs) và các khoản tiền đầu ra (output). Người gửi tiền phải chứng minh sự sở hữu của họ với các khoản tiền đầu vào bằng cách sử dụng khóa bí mật để ký trên giao dịch và blockchain hay miner hay bất kỳ ai có thể kiểm tra được sự sở hữu đó thông qua khóa công khai (public key) và địa chỉ. Việc thực hiện giao dịch sẽ tạo ra (các) khoản tiền đầu ra để sử dụng sau này. Một khoản đầu ra chỉ có thể được sử dụng **TOÀN BỘ MỘT LẦN**, do đó để chuyển một khoản tiền nhỏ hơn số tiền một khoản đầu vào thì cần thêm một địa chỉ nữa để nhận tiền thối, địa chỉ này thuộc sở hữu của người gửi tiền.
 
-Ngoài các giao dịch không hợp lệ (không đúng định dạng, không thỏa mãn điều kiện sở hữu) không được chấp nahan65 các giao dịch lưu trên blockchain được chia thành 2 nhóm: giao dịch đang chờ xác nhận (unconfirmed transaction) được đặt vào khu chờ (pool) và giao dịch đã được xác nhận (confirmed transaction) được đặt trong 
+Ngoài các giao dịch không hợp lệ (không đúng định dạng, không thỏa mãn điều kiện sở hữu) không được chấp nhận các giao dịch lưu trên blockchain được chia thành 2 nhóm: giao dịch đang chờ xác nhận (unconfirmed transaction) được đặt vào khu chờ (pool) và giao dịch đã được xác nhận (confirmed transaction) được đặt trong. Lưu ý: Blockchain KHÔNG THỂ kiểm tra `lockScript` cũng như địa chỉ có tồn tại hay không.
 
 ### Băm
 
